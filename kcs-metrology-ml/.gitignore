@@ -1,0 +1,12 @@
+# Raw towing-tank data (download from University of Southampton DOI: 10.5258/SOTON/D3076)
+RAWDATA/
+*.zip
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,17 @@
+{
+  "random_row_nrmse": 0.21874204863992427,
+  "grouped_nrmse": 0.5070173017771055,
+  "leakage_understatement_pct": 56.85708399432738,
+  "ref_thrust_torque_ratio": 82.31268983250713,
+  "flagged_runs_3x": [
+    5,
+    6,
+    7,
+    33,
+    37,
+    45
+  ],
+  "d_ood_p90": 3.0568989246384364,
+  "d_ood_p975": 3.5606376160599,
+  "cov_regularization": "1e-6 * I on standardized training-group centroids (guarantees invertibility with one-hot columns)"
+}
